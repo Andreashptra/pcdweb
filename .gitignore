@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+dataset/
+model/
+*.h5
+*.pkl
+*.pt
+*.zip
+*.rar
+*.mp4
+*.avi
